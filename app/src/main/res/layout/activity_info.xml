@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Informasi Pengelolaan Sampah"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"
+            android:layout_marginTop="32dp" />
+
+        <ImageView
+            android:id="@+id/image"
+            android:layout_width="400dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:layout_gravity="center_horizontal"
+            android:scaleType="fitCenter"
+            android:src="@drawable/pengelolaan" />
+
+
+        <TextView
+            android:id="@+id/tvInfoContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:lineSpacingExtra="6dp"
+            android:justificationMode="inter_word"
+            android:text="Sampah menjadi masalah serius di Indonesia, dengan produksi mencapai lebih dari 67 juta ton per tahun. Rendahnya kesadaran masyarakat dalam memilah sampah dan sistem daur ulang yang belum optimal menyebabkan banyak sampah mencemari lingkungan. Hal ini berdampak pada banjir, pencemaran, dan penurunan kualitas hidup.
+\n\nUntuk mengatasi masalah ini, aplikasi penukaran sampah dibuat sebagai solusi digital yang mendorong masyarakat lebih peduli terhadap pengelolaan sampah. Aplikasi ini memberikan insentif bagi pengguna yang menukarkan sampah, mempermudah akses ke bank sampah, dan mendukung pengurangan sampah ke TPA. Dengan cara ini, sampah bisa bernilai dan ikut berkontribusi pada kelestarian lingkungan." />
+
+        <ImageView
+            android:id="@+id/imageBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/tabelsampah"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="-40dp"/>
+
+    </LinearLayout>
+</ScrollView>
